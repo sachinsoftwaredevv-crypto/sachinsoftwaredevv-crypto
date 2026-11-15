@@ -1,6 +1,6 @@
 # Hi, I'm Sachin S 👋
 
-**Aspiring Network Engineer | CCNA Aspirant | Python | NOC**
+**Aspiring Network Engineer | Python | NOC**
 
 BE Computer Science student from Salem, Tamil Nadu, learning networking from zero — with Python for automation.
 
@@ -9,7 +9,7 @@ BE Computer Science student from Salem, Tamil Nadu, learning networking from zer
 ## 🌱 Currently learning
 
 - **Python** — basics, files, and networking scripts (ping checker, subnet calculator)
-- **Networking / CCNA** — TCP/IP, routing & switching, subnetting, LAN/WAN, DNS, DHCP
+- **Networking** — TCP/IP, routing & switching, subnetting, LAN/WAN, DNS, DHCP
 - **Tools** — Cisco Packet Tracer, Wireshark, PuTTY
 
 ---
@@ -37,7 +37,7 @@ All projects: https://github.com/sachinsoftwaredevv-crypto?tab=repositories
 
 First role: **NOC Engineer / Junior Network Engineer / L1 Trainee**
 
-Learning until 31 Dec 2026, applying from 1 Jan 2027 — continuing CCNA while applying.
+Learning until 31 Dec 2026, applying from 1 Jan 2027.
 
 ---
 
