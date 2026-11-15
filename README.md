@@ -1,9 +1,9 @@
 # Hi, I'm Sachin S 👋
-**Aspiring Network Engineer | CCNA Aspirant | Python | NOC**
+**Aspiring Network Engineer | Python | NOC**
 BE Computer Science student from Salem, Tamil Nadu, learning networking from zero — with Python for automation.
 ## 🌱 Currently learning
 - **Python** — basics, files, and networking scripts (ping checker, subnet calculator)
-- **Networking / CCNA** — TCP/IP, routing & switching, subnetting, LAN/WAN, DNS, DHCP
+- **Networking / — TCP/IP, routing & switching, subnetting, LAN/WAN, DNS, DHCP
 - **Tools** — Cisco Packet Tracer, Wireshark, PuTTY
 ## 🛠️ Skills
 Python · Computer Networking · TCP/IP · Routing · Subnetting · Network Troubleshooting · Network Monitoring · Packet Tracer · Wireshark · DNS · DHCP · LAN/WAN · React · JavaScript · Java
