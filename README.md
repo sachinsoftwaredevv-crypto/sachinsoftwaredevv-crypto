@@ -16,7 +16,7 @@ BE Computer Science student from Salem, Tamil Nadu, learning networking from zer
 
 ## 🛠️ Skills
 
-Python · Computer Networking · TCP/IP · Routing · Subnetting · Network Troubleshooting · Network Monitoring · Packet Tracer · Wireshark · DNS · DHCP · LAN/WAN · React · JavaScript · Java
+Python · Computer Networking · TCP/IP · Routing · Subnetting · Network Troubleshooting · Network Monitoring · Packet Tracer · Wireshark · DNS · DHCP · LAN/WAN
 
 ---
 
@@ -24,10 +24,9 @@ Python · Computer Networking · TCP/IP · Routing · Subnetting · Network Trou
 
 | Project | What it is |
 | --- | --- |
-| [TaskFlow](https://github.com/sachinsoftwaredevv-crypto/taskflow) | Responsive task management dashboard in React.js, with LocalStorage |
-| [EduVista](https://github.com/sachinsoftwaredevv-crypto/eduvistaa) | Responsive online learning platform in React.js, HTML, CSS and JavaScript |
-| [StackSnap](https://github.com/sachinsoftwaredevv-crypto/stacksnap) | Website technology detector demo in React + Vite |
-| [Railway-reservation-system](https://github.com/sachinsoftwaredevv-crypto/Railway-reservation-system) | Railway ticket booking system in Java (console app) |
+| [Network Traffic Log Analyzer](https://github.com/sachinsoftwaredevv-crypto/network-traffic-log-analyzer) | Python log-parsing tool — extracts IPs, ports, protocols and packet counts from 10,000+ traffic records, detects abnormal traffic, SQL summaries, Excel report |
+| [Python Ping Checker](https://github.com/sachinsoftwaredevv-crypto/python-ping-checker) | Network reachability monitor — tests 50+ IPs/hostnames, reports UP/DOWN with latency, timestamped CSV report |
+| [Python Subnet Calculator](https://github.com/sachinsoftwaredevv-crypto/python-subnet-calculator) | CIDR subnet tool — network/broadcast address, usable host range, split networks, prefix table |
 
 All projects: https://github.com/sachinsoftwaredevv-crypto?tab=repositories
 
