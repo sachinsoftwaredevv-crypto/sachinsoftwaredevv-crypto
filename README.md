@@ -16,12 +16,12 @@
 
 ### 👤 Who Am I?
 
-I'm **Sachin S**, a final-year B.E. Computer Science student from **Salem, Tamil Nadu**, learning networking from zero — with Python for automation.
+I'm **Sachin S**, a final-year B.E. Computer Science student from **Salem, Tamil Nadu**,
 
-I'm working towards my first role as a **NOC Engineer / Junior Network Engineer / L1 Trainee**. My path is practical: learn one networking topic at a time, build a small tool or lab for it, and keep going until I can troubleshoot a real network.
+I'm working towards my first role as a **Junior Network Engineer **.
 
-- 🌱 Currently learning: **Python, TCP/IP, routing & switching, subnetting, LAN/WAN, DNS, DHCP**
-- 🛠️ Hands-on with: **Cisco Packet Tracer, Wireshark, PuTTY**
+- 🌱 Currently: **Python, TCP/IP, routing & switching, subnetting, LAN/WAN, DNS, DHCP**
+- 🛠️ Hands-on: **Cisco Packet Tracer, Wireshark, PuTTY**
 
 ---
 
