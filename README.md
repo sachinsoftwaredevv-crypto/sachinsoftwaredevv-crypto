@@ -22,7 +22,6 @@ I'm working towards my first role as a **NOC Engineer / Junior Network Engineer 
 
 - 🌱 Currently learning: **Python, TCP/IP, routing & switching, subnetting, LAN/WAN, DNS, DHCP**
 - 🛠️ Hands-on with: **Cisco Packet Tracer, Wireshark, PuTTY**
-- 🎯 Goal: learning until **31 Dec 2026**, applying from **1 Jan 2027**
 
 ---
 
