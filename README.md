@@ -12,63 +12,116 @@
 - 💼 Seeking a **remote AI automation / software development** opportunity where I can learn fast and contribute through real, working projects
 - 🗣️ Languages: **Tamil** (native) · **English** (working proficiency, improving daily)
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=90&section=header&text=&fontSize=0" width="100%" />
+
 ## 🛠️ Technical Skills
 
-| Area | Skills |
-| --- | --- |
-| Programming & Backend | Python, Flask, SQLite, SQL basics |
-| AI Automation | Prompt design, AI-assisted workflows, ChatGPT, Gemini, Claude |
-| Local AI | Local LLMs with Ollama |
-| Tools | Git, GitHub, Visual Studio Code, Windows, macOS |
-| Currently Learning | HTML, CSS, JavaScript, MySQL, Docker, n8n, RAG |
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=AI+Automation+Developer;Python+%7C+Flask+%7C+SQLite;AI-Assisted+Workflows+%7C+Prompt+Design;Currently+Learning%3A+Docker+%7C+n8n+%7C+RAG" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,flask,sqlite,git,github,vscode&theme=dark&perline=6" alt="Core skills" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prompt%20Design-7C3AED?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI%20Workflows-06B6D4?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-111827?style=for-the-badge&logo=ollama&logoColor=white" />
+</p>
+
+<p align="center"><b>🌱 Currently Learning</b></p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,mysql,docker&theme=dark&perline=5" alt="Currently learning" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-0F766E?style=flat-square&logo=langchain&logoColor=white" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=90&section=header&text=&fontSize=0" width="100%" />
 
 ## 🚀 Projects
 
-### Revision Planner
-**Python · Flask · SQLite**
+<table align="center">
+<tr>
+<td width="50%" valign="top">
 
-- Built a study revision planner web application to organise subjects, topics and revision schedules in one place
-- Implemented database-backed storage with SQLite so plans are saved and can be updated over time
-- Focused on a simple, student-friendly workflow for planning daily revision without confusion
+### 📚 Revision Planner
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-### DupeGuard
-**Python · Duplicate Detection**
+Study revision planner web app to organise **subjects, topics and revision schedules**, with database-backed storage so plans are saved and updated over time.
 
-- Developed a tool to help identify duplicate content / files and reduce repeated, cluttered data
-- Applied problem-solving and automation thinking to a common file-management task
+</td>
+<td width="50%" valign="top">
 
-### OSINT Safety Suite
-**Python · Public Information · Self-Audit**
+### 🧹 DupeGuard
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Automation](https://img.shields.io/badge/Automation-06B6D4?style=flat-square&logo=robotframework&logoColor=white)
 
-- Built a legal, public-information-only safety suite for checking what information is publicly visible about oneself
-- Designed for self-audit and awareness only, with no private-data access or misuse
+Tool to identify **duplicate content / files** and reduce repeated, cluttered data — automation thinking applied to file management.
 
-### MAX-276 AI Content Automation Workflow
-**AI Tools · YouTube Shorts · Instagram Reels**
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-- Run a daily AI-assisted content workflow for short-form videos, from topic selection and scripting to voiceover and publishing
-- Verify audio and final output before every upload, and keep a consistent thumbnail and posting format
-- Use prompt design and repeatable checklists to make the daily process faster and more consistent
+### 🛡️ OSINT Safety Suite
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Self-Audit](https://img.shields.io/badge/Self--Audit-0F766E?style=flat-square&logo=shield&logoColor=white)
+
+Legal, **public-information-only** safety suite for checking what is publicly visible about oneself. Self-audit and awareness only.
+
+</td>
+<td width="50%" valign="top">
+
+### 🎬 MAX-276 AI Content Workflow
+![AI Tools](https://img.shields.io/badge/AI%20Tools-7C3AED?style=flat-square&logo=openai&logoColor=white) ![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white) ![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)
+
+Daily **AI-assisted content workflow** — topic, script, voiceover to publishing, with audio and final-output verification before every upload.
+
+</td>
+</tr>
+</table>
 
 ## 🔨 Currently Building
 
-### AI Job Application Assistant
-**Python · Flask · LLM APIs · Prompt Design**
+<table align="center">
+<tr>
+<td width="33%" valign="top">
 
-- Building a tool that compares a job description with my resume skills and highlights matching and missing skills
-- Designing prompt workflows to draft a tailored summary and project bullets, with my own final review and editing before applying
+### 🤖 AI Job Assistant
+`Python · Flask · LLM APIs`
 
-### AI Document Q&A Assistant
-**Python · RAG · Embeddings · Ollama**
+Compares a job description with my resume skills and drafts tailored bullets for my final review.
 
-- Building a document assistant that reads PDF / text files, splits content into chunks and retrieves the most relevant sections for a question
-- Designing answers with source references using a local LLM through Ollama, keeping documents on my own system
+</td>
+<td width="33%" valign="top">
 
-### AI Workflow Automation Agent
-**Python · APIs · Webhooks · n8n**
+### 📄 AI Document Q&A
+`Python · RAG · Ollama`
 
-- Building an automation workflow that collects form / email inputs, classifies and summarises them, and sends a ready-to-review alert
-- Designing human-approval steps before any message is sent, so automation saves time without losing control
+Reads PDF / text, retrieves relevant sections, designs source-referenced answers with a local LLM.
+
+</td>
+<td width="33%" valign="top">
+
+### ⚙️ AI Workflow Agent
+`Python · APIs · n8n`
+
+Collects form / email inputs, classifies and summarises them, sends a ready-to-review alert.
+
+</td>
+</tr>
+</table>
 
 ## 🎓 Education
 
