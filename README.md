@@ -5,12 +5,46 @@
 
 ## 📌 About Me
 
-- 🎓 Final-year **B.E. Computer Science and Engineering** student at **Hindusthan College of Technology, Salem** (2023–2027), CGPA **8.03/10**
-- 🤖 Building a career in **AI automation** — AI-assisted workflows and practical tools that are simple, useful and easy to explain
-- 🐍 Software foundation in **Python, Flask and SQLite**
-- 🌱 Currently learning **HTML, CSS, JavaScript, MySQL, Docker, n8n and RAG**
-- 💼 Seeking a **remote AI automation / software development** opportunity where I can learn fast and contribute through real, working projects
-- 🗣️ Languages: **Tamil** (native) · **English** (working proficiency, improving daily)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Final-Year+B.E.+CSE+Student;AI+Automation+%2B+Software+Development;Building+Real%2C+Working+Projects" alt="About typing" />
+</p>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 Who I Am
+Final-year **B.E. Computer Science and Engineering** student at **Hindusthan College of Technology, Salem** (2023–2027) · CGPA **8.03/10**
+
+![CGPA](https://img.shields.io/badge/CGPA-8.03%2F10-2563EB?style=for-the-badge&logo=graduationcap&logoColor=white) ![Final Year](https://img.shields.io/badge/Final%20Year-2026--27-7C3AED?style=for-the-badge&logo=calendar&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 What I Do
+Building a career in **AI automation** — AI-assisted workflows and practical tools that are simple, useful and easy to explain. Software foundation in **Python, Flask and SQLite**.
+
+![AI Automation](https://img.shields.io/badge/AI%20Automation-06B6D4?style=for-the-badge&logo=robotframework&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌱 Currently Learning
+**HTML, CSS, JavaScript, MySQL, Docker, n8n and RAG**
+
+</td>
+<td width="50%" valign="top">
+
+### 🗣️ Languages
+**Tamil** (native) · **English** (working proficiency, improving daily)
+
+![Tamil](https://img.shields.io/badge/Tamil-Native-EA580C?style=flat-square) ![English](https://img.shields.io/badge/English-Working%20Proficiency-2563EB?style=flat-square)
+
+</td>
+</tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=90&section=header&text=&fontSize=0" width="100%" />
 
@@ -92,6 +126,8 @@ Daily **AI-assisted content workflow** — topic, script, voiceover to publishin
 </tr>
 </table>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=90&section=header&text=&fontSize=0" width="100%" />
+
 ## 🔨 Currently Building
 
 <table align="center">
@@ -99,7 +135,7 @@ Daily **AI-assisted content workflow** — topic, script, voiceover to publishin
 <td width="33%" valign="top">
 
 ### 🤖 AI Job Assistant
-`Python · Flask · LLM APIs`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![LLM APIs](https://img.shields.io/badge/LLM%20APIs-7C3AED?style=flat-square&logo=openai&logoColor=white)
 
 Compares a job description with my resume skills and drafts tailored bullets for my final review.
 
@@ -107,7 +143,7 @@ Compares a job description with my resume skills and drafts tailored bullets for
 <td width="33%" valign="top">
 
 ### 📄 AI Document Q&A
-`Python · RAG · Ollama`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-0F766E?style=flat-square&logo=langchain&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-111827?style=flat-square&logo=ollama&logoColor=white)
 
 Reads PDF / text, retrieves relevant sections, designs source-referenced answers with a local LLM.
 
@@ -115,7 +151,7 @@ Reads PDF / text, retrieves relevant sections, designs source-referenced answers
 <td width="33%" valign="top">
 
 ### ⚙️ AI Workflow Agent
-`Python · APIs · n8n`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![APIs](https://img.shields.io/badge/APIs-06B6D4?style=flat-square&logo=fastapi&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
 Collects form / email inputs, classifies and summarises them, sends a ready-to-review alert.
 
@@ -123,11 +159,39 @@ Collects form / email inputs, classifies and summarises them, sends a ready-to-r
 </tr>
 </table>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=90&section=header&text=&fontSize=0" width="100%" />
+
 ## 🎓 Education
 
-- **B.E. Computer Science and Engineering** — Hindusthan College of Technology, Salem · Final Year, 2026–27 · CGPA **8.03/10**
-- **Higher Secondary Certificate (HSC)** — 2022–2023 · **81.2%**
-- **Secondary School Leaving Certificate (SSLC)** — 2020–2021 · **All Pass**
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 B.E. Computer Science and Engineering
+**Hindusthan College of Technology, Salem**
+Final Year, 2026–27
+
+![CGPA](https://img.shields.io/badge/CGPA-8.03%2F10-2563EB?style=for-the-badge&logo=graduationcap&logoColor=white)
+
+</td>
+<td width="25%" valign="top">
+
+### 📘 HSC
+2022–2023
+
+![HSC](https://img.shields.io/badge/81.2%25-0F766E?style=for-the-badge&logo=bookstack&logoColor=white)
+
+</td>
+<td width="25%" valign="top">
+
+### 📗 SSLC
+2020–2021
+
+![SSLC](https://img.shields.io/badge/All%20Pass-16A34A?style=for-the-badge&logo=checkmarx&logoColor=white)
+
+</td>
+</tr>
+</table>
 
 ## 🏆 Achievements and Certifications
 
