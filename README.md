@@ -193,12 +193,48 @@ Final Year, 2026–27
 </tr>
 </table>
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=90&section=header&text=&fontSize=0" width="100%" />
+
 ## 🏆 Achievements and Certifications
 
-- **Young Achiever Award** — World Youth Federation, Dr Kalam Awards Winner (2024)
-- **SDG-Challenge Hackathon:** AI-Powered Sports Talent Assessment (2025)
-- **Paper Presentation:** Recent Trends in VLSI, KSR College (2024)
-- **Workshops:** Cyber Security, Sona College (2025) · Computer Vision, Sri Eshwar College (2025)
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+### 🏅 Young Achiever Award
+World Youth Federation · Dr Kalam Awards Winner
+
+![2024](https://img.shields.io/badge/2024-F59E0B?style=for-the-badge&logo=award&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🚀 SDG-Challenge Hackathon
+AI-Powered Sports Talent Assessment
+
+![2025](https://img.shields.io/badge/2025-7C3AED?style=for-the-badge&logo=hackathon&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📄 Paper Presentation
+Recent Trends in VLSI · KSR College
+
+![2024](https://img.shields.io/badge/2024-2563EB?style=for-the-badge&logo=presentation&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ Workshops
+Cyber Security, Sona College · Computer Vision, Sri Eshwar College
+
+![2025](https://img.shields.io/badge/2025-06B6D4?style=for-the-badge&logo=shield&logoColor=white)
+
+</td>
+</tr>
+</table>
 
 
 
